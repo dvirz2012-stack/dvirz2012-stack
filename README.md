@@ -137,8 +137,6 @@ A web app that shows the open ports on your computer and lets you terminate the 
 
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=dvirz2012-stack&amp;disable_animations=true&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;stroke=30363D&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakNum=E6EDF3&amp;sideNums=E6EDF3&amp;currStreakLabel=58A6FF&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="Dvir's GitHub contribution streak" width="495" />
-
   <br /><br />
 
   <picture>
@@ -149,13 +147,11 @@ A web app that shows the open ports on your computer and lets you terminate the 
 
 </div>
 
-<details>
   <summary><strong>More GitHub metrics</strong></summary>
   <br />
   <p align="center">
     <img src="https://raw.githubusercontent.com/dvirz2012-stack/dvirz2012-stack/main/github-metrics.svg" alt="Dvir's detailed GitHub metrics" width="700" />
   </p>
-</details>
 
 <br />
 
