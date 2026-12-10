@@ -9,7 +9,7 @@
             <section>
                 <h1 class="field">
                     <img class="avatar" src="data:image/png;base64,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" width="20" height="20" />
-                    <span>dvirz2012-stack</span>
+                    <span>Dvir Zarihan</span>
                 </h1>
                 <div class="row">
                     <section>
@@ -30,20 +30,20 @@
                         <div class="field calendar">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
-                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
-                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="105" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="120" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="135" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            632 Commits
+                            636 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -132,7 +132,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
                                     </svg>
-                                    9.02 MB used
+                                    9.04 MB used
                                 </div>
                                 <div class="field ">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -186,14 +186,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="374.48420549821424" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="374.48420549821424" y="0" width="50.10369318061799" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="424.58789867883223" y="0" width="11.616176665668704" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="436.2040753445009" y="0" width="8.191088137654479" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="444.39516348215534" y="0" width="6.246831847609863" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="450.6419953297652" y="0" width="4.7133996193851635" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="455.3553949491504" y="0" width="2.455486737203678" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="457.8108816863541" y="0" width="2.18911831364589" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="373.8254309738902" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="373.8254309738902" y="0" width="50.01555318390431" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="423.84098415779454" y="0" width="11.59574204881428" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="435.43672620660885" y="0" width="8.176678771084799" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="443.6134049776937" y="0" width="6.235842722785583" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="449.8492477004792" y="0" width="4.7051080344621665" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="454.55435573494134" y="0" width="3.2603769426016664" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="457.8147326775431" y="0" width="2.1852673224569754" height="8" fill="#A97BFF"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -206,7 +206,7 @@
                             </div>
                             <small>
                                 <div>2.89 MB</div>
-                                <div>81.41%</div>
+                                <div>81.27%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -218,7 +218,7 @@
                             </div>
                             <small>
                                 <div>89.6 kB</div>
-                                <div>2.53%</div>
+                                <div>2.52%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -241,8 +241,8 @@
                                 Rust
                             </div>
                             <small>
-                                <div>18.9 kB</div>
-                                <div>0.53%</div>
+                                <div>25.2 kB</div>
+                                <div>0.71%</div>
                             </small>
                         </div>
                     </section>
@@ -256,7 +256,7 @@
                             </div>
                             <small>
                                 <div>386 kB</div>
-                                <div>10.89%</div>
+                                <div>10.87%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -300,7 +300,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 9 Dec 2026, 09:01:08  with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 10 Dec 2026, 12:30:01  with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
